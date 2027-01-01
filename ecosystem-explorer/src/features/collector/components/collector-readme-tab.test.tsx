@@ -32,7 +32,7 @@ describe("CollectorReadmeTab", () => {
     [
       "fails to load",
       { data: null, loading: false, error: new Error("404") },
-      "Component documentation is not available for this version.",
+      "Could not load the component documentation.",
     ],
   ])("says so while the README %s", (_, state, text) => {
     vi.mocked(useComponentReadme).mockReturnValue(state);

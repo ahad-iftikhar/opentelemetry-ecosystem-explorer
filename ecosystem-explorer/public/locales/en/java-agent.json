@@ -205,7 +205,7 @@
   },
   "standaloneLibrary": {
     "loading": "Loading library documentation...",
-    "error": "Library documentation is not available for this version."
+    "error": "Could not load the library documentation."
   },
   "releaseComparison": {
     "title": "Release Comparison",

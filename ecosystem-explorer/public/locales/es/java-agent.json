@@ -205,7 +205,7 @@
   },
   "standaloneLibrary": {
     "loading": "Cargando documentación de la biblioteca...",
-    "error": "La documentación de la biblioteca no está disponible para esta versión."
+    "error": "No se pudo cargar la documentación de la biblioteca."
   },
   "releaseComparison": {
     "title": "Comparación de versiones",

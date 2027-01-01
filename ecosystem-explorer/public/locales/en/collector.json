@@ -501,7 +501,7 @@
     },
     "readme": {
       "loading": "Loading component documentation...",
-      "error": "Component documentation is not available for this version."
+      "error": "Could not load the component documentation."
     },
     "loading": "Loading Collector ecosystem data...",
     "error": "Error loading Collector data"
